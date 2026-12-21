@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+
+    android:layout_margin="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/log_in"
+        android:textSize="24sp"
+        android:layout_marginBottom="10sp"
+        />
+
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:id="@+id/emailEt"
+            android:hint="@string/email"
+            android:inputType="textEmailAddress"
+            android:autofillHints="emailAddress"
+            />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:autofillHints="password"
+            android:id="@+id/passwordEt"
+            android:hint="@string/password"
+            android:inputType="textPassword"/>
+
+        <Button
+            android:layout_width="150sp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:id="@+id/loginBtn"
+            android:backgroundTint="@color/primary"
+            android:text="@string/log_in"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/dont_have_an_account"
+                android:layout_marginEnd="3sp"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:id="@+id/signupTv"
+                android:layout_height="wrap_content"
+                android:textColor="@color/secondary"
+                android:text="@string/sign_up_small"/>
+
+        </LinearLayout>
+
+</LinearLayout>
